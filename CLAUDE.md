@@ -205,7 +205,7 @@ python3 build/next_task.py         # 다음 작업이 나온다
 | Q2 | 학급 코드 범위 | 학교별 분리 |
 | Q3 | 8차시 이미지 업로드 | 기능 없음. 인쇄물 또는 교사 화면 공유로 대체한다 |
 | Q4 | 10차시 위험 신호 표시 | 익명 집계만. 개별 학생을 특정하는 화면을 만들지 않는다 |
-| Q5 | 웹앱 데이터 저장 방식 | Firebase 실시간 DB(`remind-c2610`, 경로 `/wise` 아래) + 같은 기록을 Google Sheets(`1szLUD-hzMwQh7aaae5S9S7OS-hEXMEMj2Vhbd-hjjFM`)에 백업. 설정값은 `spec/07_웹앱_공통사양.md` 한 곳에만 둔다 |
+| Q5 | 웹앱 데이터 저장 방식 | Firebase 실시간 DB(`remind-c2610`, 경로 `/wise` 아래) + 같은 기록을 Google Sheets(시트 주소는 공개 저장소에 적지 않는다)에 백업. 설정값은 `spec/07_웹앱_공통사양.md` 한 곳에만 둔다 |
 | Q6 | 작업 폴더 | 로컬 디스크 `C:\wise`. 완성 후 Google Drive로 복사 |
 | Q7 | 홈페이지 형태 | 독립 정적 사이트 |
 | Q8 | 지도안 기존 초안 | `6. WISE_12차시_지도안.hwpx`를 `assets/base_지도안.hwpx`로 두고 서식 템플릿 겸 내용 기준으로 삼는다. 내용은 `lessons.json`이 정본이다 |

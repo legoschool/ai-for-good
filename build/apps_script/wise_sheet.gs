@@ -12,7 +12,8 @@
  * 2026년 G-DEAL A.N.D · CC BY-NC-SA
  */
 
-var SHEET_ID = '1szLUD-hzMwQh7aaae5S9S7OS-hEXMEMj2Vhbd-hjjFM';
+/* 공개 저장소에는 실제 ID 를 적지 않는다. 시트의 Apps Script 편집기에서만 바꿔 넣는다. */
+var SHEET_ID = '시트_ID';
 
 /* 앱 slug 를 차시 아이디로 바꾼다. lessons.json 과 같아야 한다. */
 var APP_TO_LESSON = {

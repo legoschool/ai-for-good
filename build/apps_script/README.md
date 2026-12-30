@@ -12,10 +12,10 @@
 
 ## 1. 붙여 넣기
 
-1. 기록용 시트를 연다.
-   https://docs.google.com/spreadsheets/d/1szLUD-hzMwQh7aaae5S9S7OS-hEXMEMj2Vhbd-hjjFM/edit
+1. 기록용 시트를 연다. 시트 주소는 공개 저장소에 적지 않는다.
 2. 메뉴에서 **확장 프로그램 → Apps Script** 를 연다.
-3. 편집기에 있던 코드를 **전부 지우고** `build/apps_script/wise_sheet.gs` 의 내용을 그대로 붙여 넣는다.
+3. 편집기에 있던 코드를 **전부 지우고** `build/apps_script/wise_sheet.gs` 의 내용을 붙여 넣는다.
+   `SHEET_ID` 의 `시트_ID` 를 기록용 시트의 ID 로 바꾼다.
 4. 저장한다. 프로젝트 이름은 아무렇게나 두어도 된다.
 
 ## 2. 탭 만들기 (한 번만)

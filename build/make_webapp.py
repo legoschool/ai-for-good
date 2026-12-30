@@ -27,7 +27,8 @@ from webapp_core import TEMPLATE
 
 T.setup_console()
 
-SHEET_ID = "1szLUD-hzMwQh7aaae5S9S7OS-hEXMEMj2Vhbd-hjjFM"
+# 기록용 시트 ID 는 공개 저장소에 적지 않는다.
+SHEET_ID = "시트_ID"
 
 # Apps Script 웹 앱 배포 주소. data/sheet_endpoint.txt 에 한 줄로 둔다.
 # 파일이 없으면 자리표시자를 쓰고, 앱은 시트 백업만 건너뛴다.
